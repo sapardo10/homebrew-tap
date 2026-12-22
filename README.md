@@ -8,4 +8,4 @@ Homebrew tap for sapardo10 apps.
 brew install --cask sapardo10/tap/droidmount
 ```
 
-The `droidmount` cask is added to `Casks/` after the first signed and notarized DroidMount release. Until then, this command does not work.
+This installs the signed and notarized DroidMount release, and FUSE-T, which it needs.
